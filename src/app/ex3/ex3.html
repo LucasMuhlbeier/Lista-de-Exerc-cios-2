@@ -1,0 +1,16 @@
+<div class="container">
+<h2>Contador de Nomes</h2>
+
+<input [(ngModel)]="nome" placeholder="Digite um nome" />
+<button (click)="adicionarNome()">Adicionar</button>
+
+<h3>Lista de Nomes</h3>
+<ul>
+  <li *ngFor="let item of listaNomes; let i = index">
+    {{ item }}
+    <button (click)="removerNome(i)">Remover</button>
+  </li>
+</ul>
+
+<p>Total de nomes: {{ listaNomes.length }}</p>
+</div>

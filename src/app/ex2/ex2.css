@@ -1,0 +1,23 @@
+.container {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 1em;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.form-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 1em;
+}
+
+input[type='number'] {
+  flex: 1;
+  padding: 0.5em;
+}
+
+button {
+  padding: 0.5em 1em;
+  cursor: pointer;
+}

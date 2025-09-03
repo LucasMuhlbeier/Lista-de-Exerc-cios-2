@@ -1,0 +1,20 @@
+<div class="container">
+  <h2>Lista de Números</h2>
+
+  <div class="form-group">
+    <input type="number" [(ngModel)]="numero" placeholder="Digite um número" />
+    <button (click)="adicionarNumero()">Adicionar Número</button>
+  </div>
+
+  <ul>
+    <li *ngFor="let num of numeros; let i = index">
+      {{ num }}
+      <button (click)="removerNumero(i)">Remover</button>
+    </li>
+  </ul>
+
+  <div *ngIf="numeros.length > 0">
+    <p><strong>Soma:</strong> {{ soma }}</p>
+    <p><strong>Média:</strong> {{ media | number:'1.2-2' }}</p>
+  </div>
+</div>
